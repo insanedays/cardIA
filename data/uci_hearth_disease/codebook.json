@@ -1,0 +1,128 @@
+[
+  {
+    "name": "age",
+    "role": "Feature",
+    "type": "Integer",
+    "description": null,
+    "units": "years",
+    "missing_values": true,
+    "nota_clinica": "Idade em anos. Fator de risco não modificável, associado à prevalência de doenças cardiovasculares."
+  },
+  {
+    "name": "sex",
+    "role": "Feature",
+    "type": "Categorical",
+    "description": null,
+    "units": null,
+    "missing_values": true,
+    "nota_clinica": "1 masculino, 0 feminino. Diferenças epidemiológicas entre sexos."
+  },
+  {
+    "name": "cp",
+    "role": "Feature",
+    "type": "Categorical",
+    "description": null,
+    "units": null,
+    "missing_values": true,
+    "nota_clinica": "Tipo de dor no peito (0–3). Associada a angina e doença coronariana."
+  },
+  {
+    "name": "trestbps",
+    "role": "Feature",
+    "type": "Integer",
+    "description": "resting blood pressure (on admission to the hospital)",
+    "units": "mm Hg",
+    "missing_values": true,
+    "nota_clinica": "Pressão arterial em repouso (mmHg). Diagnóstico de hipertensão, risco de IAM/AVC."
+  },
+  {
+    "name": "chol",
+    "role": "Feature",
+    "type": "Integer",
+    "description": "serum cholestoral",
+    "units": "mg/dl",
+    "missing_values": true,
+    "nota_clinica": "Colesterol sérico (mg/dL). Níveis elevados indicam risco aterosclerótico."
+  },
+  {
+    "name": "fbs",
+    "role": "Feature",
+    "type": "Categorical",
+    "description": "fasting blood sugar > 120 mg/dl",
+    "units": null,
+    "missing_values": true,
+    "nota_clinica": "Glicemia em jejum >120 mg/dL (1 sim, 0 não). Indica diabetes, fator de risco cardiovascular."
+  },
+  {
+    "name": "restecg",
+    "role": "Feature",
+    "type": "Categorical",
+    "description": null,
+    "units": null,
+    "missing_values": true,
+    "nota_clinica": "Resultados do ECG de repouso. Alterações elétricas cardíacas."
+  },
+  {
+    "name": "thalach",
+    "role": "Feature",
+    "type": "Integer",
+    "description": "maximum heart rate achieved",
+    "units": null,
+    "missing_values": true,
+    "nota_clinica": "Frequência cardíaca máxima alcançada. Resposta cardiovascular ao esforço."
+  },
+  {
+    "name": "exang",
+    "role": "Feature",
+    "type": "Categorical",
+    "description": "exercise induced angina",
+    "units": null,
+    "missing_values": true,
+    "nota_clinica": "Angina induzida por exercício (1 sim, 0 não). Indicador típico de doença coronariana."
+  },
+  {
+    "name": "oldpeak",
+    "role": "Feature",
+    "type": "Integer",
+    "description": "ST depression induced by exercise relative to rest",
+    "units": null,
+    "missing_values": true,
+    "nota_clinica": "Depressão do segmento ST induzida por exercício. Marcador de isquemia."
+  },
+  {
+    "name": "slope",
+    "role": "Feature",
+    "type": "Categorical",
+    "description": null,
+    "units": null,
+    "missing_values": true,
+    "nota_clinica": "Inclinação do segmento ST no pico do exercício. Relacionado a distúrbios isquêmicos."
+  },
+  {
+    "name": "ca",
+    "role": "Feature",
+    "type": "Integer",
+    "description": "number of major vessels (0-3) colored by flourosopy",
+    "units": null,
+    "missing_values": true,
+    "nota_clinica": "Número de vasos principais corados por fluoroscopia (0–3). Gravidade anatômica."
+  },
+  {
+    "name": "thal",
+    "role": "Feature",
+    "type": "Categorical",
+    "description": null,
+    "units": null,
+    "missing_values": true,
+    "nota_clinica": "Talassemia: 3 normal, 6 defeito fixo, 7 defeito reversível."
+  },
+  {
+    "name": "num",
+    "role": "Target",
+    "type": "Integer",
+    "description": "diagnosis of heart disease",
+    "units": null,
+    "missing_values": true,
+    "nota_clinica": null
+  }
+]

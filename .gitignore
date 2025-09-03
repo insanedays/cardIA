@@ -1,0 +1,6 @@
+.venv
+.env
+treated.py
+data/visuais/chexlocalize/*
+!data/visuais/chexlocalize/manifest*
+treated.py
